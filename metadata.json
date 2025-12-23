@@ -1,0 +1,7 @@
+{
+  "name": "ShopSense AI Video Analyzer",
+  "description": "An intelligent video shopping assistant that detects products in real-time when a video is paused, providing instant shopping links and interactive product highlighting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
